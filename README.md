@@ -24,3 +24,13 @@ How to run
 -c 16384  is the context length if you get errors you might need to decrease your context length  
 
 --jinja -rea off turns off qwen 3's thinking where it shows you its thought process because thats breaking our immersion 
+
+2. Build and install
+Needs the .NET SDK (6 or newer) — https://dotnet.microsoft.com/download
+
+cd LocalAIChat
+dotnet build -c Release
+If Bannerlord isn't in the default Steam folder:
+
+dotnet build -c Release /p:GameFolder="D:\SteamLibrary\steamapps\common\Mount & Blade II Bannerlord"
+The build copies everything into <Bannerlord>\Modules\LocalAIChat\. Enable Local AI Chat in the launcher's Mods tab and start a campaign.

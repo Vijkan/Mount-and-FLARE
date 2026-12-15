@@ -29,9 +29,14 @@ https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF/blob/mai
 2. Build and install
 Needs the .NET SDK (6 or newer) — https://dotnet.microsoft.com/download
 
+Download the zip from the releases tab in github and unzip it somewhere 
+
 cd LocalAIChat
+
 dotnet build -c Release
+
 If Bannerlord isn't in the default Steam folder:
 
 dotnet build -c Release /p:GameFolder="D:\SteamLibrary\steamapps\common\Mount & Blade II Bannerlord"
+
 The build copies everything into <Bannerlord>\Modules\LocalAIChat\. Enable Local AI Chat in the launcher's Mods tab and start a campaign.

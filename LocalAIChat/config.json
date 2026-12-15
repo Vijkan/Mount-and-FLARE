@@ -1,0 +1,18 @@
+{
+  "Endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+  "Model": "local",
+  "ApiKey": "",
+  "Temperature": 0.8,
+  "MaxTokens": 300,
+  "HistoryTurns": 20,
+  "TimeoutSeconds": 180,
+  "DisableThinking": true,
+  "ExtraSystemPrompt": "",
+
+  "LocalRadius": 45,
+  "MaxNearbySettlements": 6,
+  "MaxLocalEvents": 10,
+  "MaxRealmEvents": 10,
+  "EventMaxAgeDays": 168,
+  "DumpPromptToFile": true
+}

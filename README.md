@@ -9,7 +9,7 @@ How to run
    
 https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF/blob/main/Qwen3.6-35B-A3B-uncensored-heretic-Q3_K_M.gguf
 
-   1.4. once you run that command or download the gguf manually from hugginface run this command in llama.cpp\build\bin\Release
+   1.4. once you run that command or download the gguf manually from hugginface run this command in llama.cpp
    
     .\llama-server -m "Absolute path to your gguf" --tensor-split 1,0,0 --n-gpu-layers 999 --host 0.0.0.0 --port 8080 -c 16384 --jinja -rea off
     

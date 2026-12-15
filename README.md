@@ -6,7 +6,7 @@ How to run
   1.2. go to [https://github.com/ggml-org/llama.cpp/releases]([url](https://github.com/ggml-org/llama.cpp/releases)) and download the windows x64 vulkan version
   
    1.3. once you work your way through installing it go to huggin face sign up for an account and do their little I promise not to do evil prompt then run the following in your terminal : llama serve -hf llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF:Q3_K_M
-   [incase you run into issues ]([url](https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF/blob/main/Qwen3.6-35B-A3B-uncensored-heretic-Q3_K_M.gguf))
+   [incase you run into issues ]((https://huggingface.co/llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-GGUF/blob/main/Qwen3.6-35B-A3B-uncensored-heretic-Q3_K_M.gguf))
    
    1.4. once you run that command or download the gguf manually from hugginface run this command in llama.cpp\build\bin\Release
    
